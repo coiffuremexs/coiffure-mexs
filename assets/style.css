@@ -190,13 +190,7 @@ a.tile:hover { transform: translateY(-3px); background: rgba(255, 255, 255, 0.4)
 .tile address { font-style: normal; }
 .pin { width: 18px; height: 24px; margin: 10px auto 0; fill: rgba(255, 255, 255, 0.75); }
 .tile__hint { display: block; margin-top: 6px; font-size: 0.85rem; color: var(--muted); }
-.tile--phone {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--link);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
+.btn--phone { margin: 4px 0 18px; font-size: 1.15rem; letter-spacing: 0.02em; }
 .parking { display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 600; }
 .parking__icon {
   display: inline-grid; place-items: center;
