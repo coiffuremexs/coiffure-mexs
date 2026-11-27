@@ -197,6 +197,14 @@ a.tile:hover { transform: translateY(-3px); background: rgba(255, 255, 255, 0.4)
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.parking { display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 600; }
+.parking__icon {
+  display: inline-grid; place-items: center;
+  width: 26px; height: 26px; flex: none;
+  border-radius: 5px;
+  background: #2f6db5; color: #fff;
+  font-weight: 700; font-size: 0.95rem; line-height: 1;
+}
 .hours { margin: 0; }
 .hours span { color: #7c7c7c; font-weight: 700; }
 .area { max-width: 420px; margin: 10px 0 0; font-size: 0.95rem; line-height: 1.5; color: var(--muted); }
