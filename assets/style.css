@@ -207,6 +207,10 @@ a.tile:hover { transform: translateY(-3px); background: rgba(255, 255, 255, 0.4)
 }
 .btn--phone:hover .btn__icon-wrap { transform: scale(1.08); }
 .btn__icon { width: 1em; height: 1em; fill: currentColor; }
+.btn--termin { margin-top: 0.6em; padding-right: 1.5em; text-align: left; }
+.btn__text { display: flex; flex-direction: column; line-height: 1.2; }
+.btn__label { font-size: 1.05rem; font-weight: 700; letter-spacing: 0; }
+.btn__sub { font-size: 0.9rem; font-weight: 600; color: var(--muted); letter-spacing: 0.02em; }
 .call__hint { display: none; font-size: 0.85rem; color: var(--muted); }
 @media (hover: none) and (pointer: coarse) { .call__hint { display: block; } }
 .js .reveal.is-visible .btn__icon { animation: ring 0.9s ease-in-out 1.3s 1; }
