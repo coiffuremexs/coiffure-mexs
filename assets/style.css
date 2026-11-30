@@ -190,8 +190,32 @@ a.tile:hover { transform: translateY(-3px); background: rgba(255, 255, 255, 0.4)
 .tile address { font-style: normal; }
 .pin { width: 18px; height: 24px; margin: 10px auto 0; fill: rgba(255, 255, 255, 0.75); }
 .tile__hint { display: block; margin-top: 6px; font-size: 0.85rem; color: var(--muted); }
-.btn--phone { display: inline-flex; align-items: center; gap: 0.5em; margin: 4px 0 18px; font-size: 1.15rem; letter-spacing: 0.02em; }
-.btn__icon { width: 1.05em; height: 1.05em; fill: currentColor; flex: none; }
+.call { display: flex; flex-direction: column; align-items: center; gap: 6px; margin: 4px 0 18px; }
+.btn--phone {
+  display: inline-flex; align-items: center; gap: 0.6em;
+  margin: 0;
+  padding: 0.45em 1.3em 0.45em 0.5em;
+  font-size: 1.15rem; letter-spacing: 0.02em;
+}
+.btn__icon-wrap {
+  display: inline-grid; place-items: center;
+  width: 2em; height: 2em; flex: none;
+  border-radius: 50%;
+  background: var(--link);
+  color: #fff;
+  transition: transform 0.25s var(--ease);
+}
+.btn--phone:hover .btn__icon-wrap { transform: scale(1.08); }
+.btn__icon { width: 1em; height: 1em; fill: currentColor; }
+.call__hint { display: none; font-size: 0.85rem; color: var(--muted); }
+@media (hover: none) and (pointer: coarse) { .call__hint { display: block; } }
+.js .reveal.is-visible .btn__icon { animation: ring 0.9s ease-in-out 1.3s 1; }
+@keyframes ring {
+  0%, 100% { transform: rotate(0); }
+  10%, 30%, 50% { transform: rotate(-14deg); }
+  20%, 40%, 60% { transform: rotate(14deg); }
+  70% { transform: rotate(0); }
+}
 .parking { display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 600; }
 .parking__icon {
   display: inline-grid; place-items: center;
@@ -274,6 +298,7 @@ a.tile:hover { transform: translateY(-3px); background: rgba(255, 255, 255, 0.4)
     opacity: 1 !important; transform: none !important; transition: none !important;
   }
   .lightbox[open] img { animation: none; }
+  .js .reveal.is-visible .btn__icon { animation: none; }
 }
 
 /* ---------- Mobile ---------- */
